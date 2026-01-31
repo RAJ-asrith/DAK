@@ -1,0 +1,20 @@
+# Maven / Java
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs
+*.log
+
+# Env
+.env
+
+# IDE / Editor
+.idea
+.classpath
+.project
+.settings
+.springBeans
+.sts4-cache
+.vscode/
+.DS_Store

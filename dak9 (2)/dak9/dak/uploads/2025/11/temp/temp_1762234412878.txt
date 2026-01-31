@@ -1,0 +1,84 @@
+uma
+
+Laptop Missing users page not there
+
+
+bhargavi 
+unused ids 404 error
+
+
+da arrears 500 errror
+
+
+elencashment
+
+cges funds 404 error after click on persno
+
+on click all exits redirecting to live server
+
+sahithya
+
+control regis
+
+dispatch register 404 error
+
+passed bills report 500 error
+
+Nomenclature Wise Report 500 error
+
+Project Wise Report 500 error
+
+consolidatedBudgetReportSummary 404 error
+
+nsdl report 404 error
+
+ITax Report 500 error
+
+exit 500 error
+
+
+niharika 
+ Stiching Charges  java sql exception
+
+transport bills sanction details 500 error
+
+
+
+public fund
+
+DRDLPF
+password  drdl.pf.
+
+
+ADMIN
+password  module99
+
+
+public fund pending payments mrocash  500error
+
+purpose wise report 500 error
+payments 404 error all sub modules
+
+9/10/2025  
+
+Radhika
+
+ot arrears new last 2 links 404 not found
+bank statements consolidated 500 error and bill wise statement when selected date and click on go throws 500 error
+
+bank statements 2 icnr 500 error
+
+after exit null pointer exception 500 error
+
+
+recovery details when selected date and submitted current date is coming and no change in form
+
+
+
+
+
+festive advance when tried to submit data from test it is going to live
+
+
+
+
